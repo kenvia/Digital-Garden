@@ -502,7 +502,7 @@ This document defines the complete requirements for the **Digital Garden** proje
 
 
 
-# 数字花园 – 
+# 数字花园
 数字花园 – 一个运行在你真实电脑上的智能数字人。自我进化、语音交互，支持 P2P 协作（远程任务执行 & 技能传授）、加密备份与漏洞秘密防御。基于 OpenClaw、LiteLLM、libp2p、IPFS 构建。本地优先、注重隐私。
 
 # 数字花园（Digital Garden）项目开发需求与设计文档
